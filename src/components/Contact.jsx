@@ -114,13 +114,13 @@ function Contact() {
       
       <div style={{ marginBottom: "2rem" }}>
         <p style={{ fontSize: "1.1rem", color: "#ffffff", marginBottom: "0.5rem" }}>
-          Email: <a href="mailto:info@rutechsolutions.com" style={linkStyle}>info@rutechsolutions.com</a>
+          Email: <a href="mailto:shadrachnuhu97@gmail.com" style={linkStyle}>shadrachnuhu97@gmail.com</a>
         </p>
         <p style={{ fontSize: "1rem", color: "#ffffff" }}>
-          LinkedIn: <a href="https://linkedin.com/company/rutechsolutions" target="_blank" rel="noopener noreferrer" style={linkStyle}>linkedin.com/company/rutechsolutions</a>
+          LinkedIn: <a href="https://linkedin.com/company/ShadrachNuhu" target="_blank" rel="noopener noreferrer" style={linkStyle}>linkedin.com/company/ShadrachNuhu</a>
         </p>
         <p style={{ fontSize: "1rem", color: "#ffffff" }}>
-          GitHub: <a href="https://github.com/rutechsolutions" target="_blank" rel="noopener noreferrer" style={linkStyle}>github.com/rutechsolutions</a>
+          GitHub: <a href="https://github.com/shady0111" target="_blank" rel="noopener noreferrer" style={linkStyle}>github.com/shady0111</a>
         </p>
       </div>
 
