@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #00010cff;
+  color: white;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+  color: orange;
+}
+
+section {
+  padding: 2rem;
+  max-width: var(--max-width, 1500px);
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+
+h1,h2,h3 { color: white; margin: .5rem 0; }
+p { margin: .5rem 0 1rem; color: #ccc; line-height:1.5 }
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+/* Navbar utilities */
+nav { width: 100%; box-sizing: border-box; }
+nav .nav-list { display: flex; gap: 1rem; align-items: center; }
+
+/* Footer layout */
+footer { padding: 28px 20px; }
+
+/* Media queries */
+
+/* Large tablets / small desktops */
+@media (max-width: 1024px) {
+  :root { --max-width: 900px; }
+  h2 { font-size: 1.9rem; }
+  .projects-grid { gap: 1.5rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+  nav .nav-list { gap: .8rem; }
+  footer { font-size: 13px; }
+}
+
+/* Tablets / portrait phones */
+@media (max-width: 768px) {
+  :root { --max-width: 720px; }
+  body { font-size: 15px; }
+  h2 { font-size: 1.6rem; }
+  section { padding: 1.5rem; }
+  /* Stack navbar */
+  nav { display: flex; flex-direction: column; align-items: stretch; gap: .75rem; padding: .5rem 1rem; }
+  nav .nav-list { flex-wrap: wrap; justify-content: center; }
+  /* About: make image full width and stack text */
+  .about__inner { flex-direction: column; text-align: center; gap: 1rem; }
+  .about__img { width: 100%; max-width: 420px; margin: 0 auto; }
+  /* Projects: single column-ish */
+  .projects-grid { grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); }
+  /* Footer: stack */
+  footer div { display: flex; flex-direction: column; align-items: center; gap: .6rem; }
+}
+
+/* Small phones */
+@media (max-width: 480px) {
+  :root { --max-width: 100%; }
+  body { font-size: 14px; }
+  h2 { font-size: 1.3rem; }
+  section { padding: 1rem; }
+  .projects-grid { gap: 1rem; grid-template-columns: 1fr; }
+  button, input, textarea { font-size: 0.95rem; }
+  /* Tighten footer */
+  footer { padding: 18px 12px; }
+}
+
+/* Helper utilities */
+.center { display:flex; align-items:center; justify-content:center; }
+.hidden-sm { display:block; }
+@media (max-width:480px){ .hidden-sm{ display:none; } }
